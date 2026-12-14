@@ -14,7 +14,8 @@ export const formConfiguration = {
   baseUrl: process.env.NEXT_PUBLIC_FORMS_API_BASE_URL ?? "",
   siteKey: process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "",
   notices: {
-    privacy: process.env.NEXT_PUBLIC_PRIVACY_NOTICE_VERSION || privacyPolicyVersion,
+    // Always the published Privacy Policy id, so a stale build setting cannot switch the forms off.
+    privacy: privacyPolicyVersion,
     feedback: process.env.NEXT_PUBLIC_FEEDBACK_CONSENT_VERSION || consent.feedback.version,
     kit: process.env.NEXT_PUBLIC_KIT_FOLLOWUP_NOTICE_VERSION || consent.kit.version,
     marketing: process.env.NEXT_PUBLIC_MARKETING_CONSENT_VERSION || consent.marketing.version,

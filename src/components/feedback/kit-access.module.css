@@ -8,9 +8,9 @@
 .notice { background:var(--color-blue-100); padding:var(--space-4); border-radius:var(--radius-small); }
 .field { display:grid; gap:var(--space-2); margin-block:var(--space-5); }
 .field label { font-weight:600; }
-.field input { width:100%; min-height:48px; font:inherit; color:inherit; background:var(--color-surface-primary); border:1px solid var(--color-border-strong); border-radius:var(--radius-small); padding:.7rem; }
+.field input, .field select { width:100%; min-height:48px; font:inherit; color:inherit; background:var(--color-surface-primary); border:1px solid var(--color-border-strong); border-radius:var(--radius-small); padding:.7rem; }
 .field span, .privacy, .consent small { font-size:.875rem; line-height:1.5; }
-.field input[aria-invalid=true] { border:2px solid var(--color-functional-pink); }
+.field input[aria-invalid=true], .field select[aria-invalid=true] { border:2px solid var(--color-functional-pink); }
 .error { margin:0; color:var(--color-functional-pink); font-weight:600; }
 .errors { padding:var(--space-4); border:2px solid var(--color-functional-pink); border-radius:var(--radius-small); }
 .errors a { color:inherit; }
