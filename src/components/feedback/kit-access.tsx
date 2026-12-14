@@ -11,6 +11,7 @@ import { AdultConfirmation } from "./adult-confirmation";
 import { retentionNotice } from "@/content/form-compliance";
 import { PrivacyAcknowledgement } from "./privacy-acknowledgement";
 import consent from "@/content/consent.json";
+import { kitWhatsAppShare } from "@/content/qualities";
 const Access = createContext<(() => void) | null>(null);
 export function KitDownloadTrigger({ children, className }: { children: ReactNode; className?: string }) {
   const open = useContext(Access);
@@ -45,7 +46,7 @@ function KitAccessDialog({ open, close }: { open: boolean; close: () => void }) 
  }}><div className={s.top}><span className={s.eyebrow}>The Home Leadership Kit</span><button type="button" onClick={close} className={s.close}>Close<span className="sr-only"> kit dialog</span></button></div>
  <h2 id="kit-dialog-title">Your Kit Is Almost Yours!</h2>
  <p id="kit-dialog-purpose">Share your details to get the free Home Leadership Kit. We&apos;d also love to hear how the activities worked for your family.</p>
- {submission.receipt ? <div><h3 ref={success} tabIndex={-1}>Your request is saved.</h3><p role="status">Your request has been saved. You can retry the download below if needed.</p><ProtectedKitDownload authorization={submission.receipt.download!} renew={submission.renewDownload} autoStart/><button type="button" className={s.check} onClick={()=>{submission.reset();setErrors({});setValues({name:"",email:"",phone:"",phoneCountry:"IN",marketingOptIn:false,adultConfirmed:false,privacyAcknowledged:false});requestAnimationFrame(()=>first.current?.focus());}}>Start another kit request</button></div> : <form method="post" noValidate aria-busy={submission.pending} onSubmit={event=>{event.preventDefault();send();}}>
+ {submission.receipt ? <div><h3 ref={success} tabIndex={-1}>Your request is saved.</h3><p role="status">Your request has been saved. You can retry the download below if needed.</p><ProtectedKitDownload authorization={submission.receipt.download!} renew={submission.renewDownload} autoStart/><p>Know a parent who would enjoy these activities?</p><a className={s.check} href={kitWhatsAppShare} target="_blank" rel="noopener noreferrer">Share the kit on WhatsApp<span className="sr-only"> (opens in a new tab)</span></a><button type="button" className={s.check} onClick={()=>{submission.reset();setErrors({});setValues({name:"",email:"",phone:"",phoneCountry:"IN",marketingOptIn:false,adultConfirmed:false,privacyAcknowledged:false});requestAnimationFrame(()=>first.current?.focus());}}>Start another kit request</button></div> : <form method="post" noValidate aria-busy={submission.pending} onSubmit={event=>{event.preventDefault();send();}}>
  {Object.values(errors).some(Boolean)&&<div ref={summary} tabIndex={-1} role="alert" className={s.errors}><strong>Please check your details.</strong><ul>{Object.entries(errors).filter(([,v])=>v).map(([key,error])=><li key={key}><a href={"#kit-"+key}>{error}</a></li>)}</ul></div>}
  <fieldset disabled={submission.pending} style={{border:0,padding:0,margin:0,minWidth:0}}>
  <legend className="sr-only">Kit request details</legend>
