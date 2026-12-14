@@ -122,6 +122,8 @@
 .footer a { color: var(--color-text-primary); text-decoration: none; min-height: 24px; display: inline-block; }
 .footer a:hover { text-decoration: underline; }
 .footerNote { border-inline-start: 1px solid var(--color-border-default); padding-inline-start: var(--space-6); }
+.footerSocial { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin-top: var(--space-4); }
+.footerSocial span { flex-basis: 100%; font-weight: 600; color: var(--color-text-primary); }
 .footerBottom { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-8); justify-content: space-between; margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--color-border-default); font-size: var(--type-supporting-size); }
 .opportunities { background: var(--color-peach-50); }
 .opportunityList { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); padding: 0; list-style: none; }
