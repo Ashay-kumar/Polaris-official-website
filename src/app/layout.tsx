@@ -32,6 +32,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://kyrolearning.com"),
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    siteName: "Kyro Learning",
+    locale: "en_IN",
+    title: "Kyro Learning",
+    description: "A beginning beyond the marks. A free Home Leadership Kit with 12 simple at-home activities for children aged 5 to 14.",
+    images: [{ url: "/images/share/og-kyro-learning.png", width: 1200, height: 630, alt: "Kyro Learning: a beginning beyond the marks. Free Home Leadership Kit for ages 5 to 14." }],
+  },
+  twitter: { card: "summary_large_image", images: ["/images/share/og-kyro-learning.png"] },
   icons: {
     icon: [{ url: publicPath("/icon.svg"), type: "image/svg+xml" }, { url: publicPath("/favicon.ico"), sizes: "16x16 32x32 48x48", type: "image/x-icon" }],
     apple: [{ url: publicPath("/apple-icon.png"), sizes: "180x180", type: "image/png" }],
