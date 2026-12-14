@@ -25,7 +25,7 @@
           },
           {
             "type": "item",
-            "text": "Home Leadership Kit requests: name, email address, phone number, the age range of the child you will use the kit with (for example “5 to 8”) and any other fields actually displayed on the request form; adult confirmation; necessary acknowledgement of the privacy notice; optional follow-up and marketing choices."
+            "text": "Home Leadership Kit requests: name, email address, phone number, the age range of the child you will use the kit with (for example “5 to 8”), the short label of the shared or campaign link you arrived through, if any (for example “whatsapp”), and any other fields actually displayed on the request form; adult confirmation; necessary acknowledgement of the privacy notice; optional follow-up and marketing choices."
           },
           {
             "type": "item",
@@ -66,7 +66,7 @@
           },
           {
             "type": "item",
-            "text": "Use the child’s age range to suggest activities that suit that age, to understand which families find the kit useful, and to count requests by age range."
+            "text": "Use the child’s age range to suggest activities that suit that age, to understand which families find the kit useful, and to count requests by age range. Use the link label to see which shared links bring families to the kit."
           },
           {
             "type": "item",
