@@ -9,6 +9,8 @@ export const qualities: { id: QualityId; name: string; description: string; exam
 
 // Modal intent only; never a direct document URL.
 export const kitDownload = "#request-kit";
+// Opens WhatsApp with a ready message a parent can forward to a friend.
+export const kitWhatsAppShare = "https://wa.me/?text=" + encodeURIComponent("I found a free kit of 12 ten-minute activities that help children aged 5 to 14 build communication, leadership, curiosity and resilience at home. Thought you might like it: https://kyrolearning.com/home-leadership-kit/?src=wa-share");
 export const perspectives = [
   { id: "parent", label: "Parent / caregiver", asset: "role-parent-caregiver.svg" },
   { id: "educator", label: "Educator", asset: "role-educator.svg" },
