@@ -1,7 +1,7 @@
 {
   "privacy-policy": {
     "title": "Privacy Policy",
-    "id": "KYRO-PRIVACY-2026-01",
+    "id": "KYRO-PRIVACY-2026-02",
     "sections": [
       {
         "heading": "1. Who we are and what this policy covers",
@@ -25,7 +25,7 @@
           },
           {
             "type": "item",
-            "text": "Home Leadership Kit requests: name, email address, phone number and any other fields actually displayed on the request form; adult confirmation; necessary acknowledgement of the privacy notice; optional follow-up and marketing choices."
+            "text": "Home Leadership Kit requests: name, email address, phone number, the age range of the child you will use the kit with (for example “5 to 8”), the short label of the shared or campaign link you arrived through, if any (for example “whatsapp”), and any other fields actually displayed on the request form; adult confirmation; necessary acknowledgement of the privacy notice; optional follow-up and marketing choices."
           },
           {
             "type": "item",
@@ -45,7 +45,7 @@
           },
           {
             "type": "paragraph",
-            "text": "We do not intentionally request government identification numbers, payment card details, medical records or information about a child through these forms. Please do not include such information in free-text fields."
+            "text": "We do not intentionally request government identification numbers, payment card details, medical records or identifying information about a child through these forms. The Home Leadership Kit form asks only for a child’s age range, never a name, exact age or date of birth. Please do not include such information in free-text fields."
           }
         ]
       },
@@ -63,6 +63,10 @@
           {
             "type": "item",
             "text": "Process Home Leadership Kit requests and provide the download after the backend confirms the submission is stored."
+          },
+          {
+            "type": "item",
+            "text": "Use the child’s age range to suggest activities that suit that age, to understand which families find the kit useful, and to count requests by age range. Use the link label to see which shared links bring families to the kit."
           },
           {
             "type": "item",
@@ -91,7 +95,7 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "The educational material on this Website may be read by people of different ages. Our submission forms, however, are intended for adults aged 18 or older. Parents and lawful guardians may request resources for a child using the adult’s own contact information. We ask that you do not include a child’s name, contact details, date of birth, health information or other identifying or sensitive details in the forms or feedback fields."
+            "text": "The educational material on this Website may be read by people of different ages. Our submission forms, however, are intended for adults aged 18 or older. Parents and lawful guardians may request resources for a child using the adult’s own contact information. The Home Leadership Kit form asks you, as the parent or guardian, for your child’s age range only. Beyond that, we ask that you do not include a child’s name, contact details, date of birth, health information or other identifying or sensitive details in the forms or feedback fields."
           },
           {
             "type": "paragraph",
