@@ -209,7 +209,9 @@
   .inviteGrid { grid-template-columns: 1fr; gap: var(--space-4); }
   .inviteGrid > .button { grid-column: 1; }
   .footerGrid { grid-template-columns: 1fr 1fr; }
-  .footerNote { display: none; }
+  .footerNote { grid-column: 1 / -1; border-inline-start: 0; padding-inline-start: 0; }
+  .footerNote > p:not(.footerSocial) { display: none; }
+  .footerSocial { margin-top: 0; }
   .questionGrid { gap: var(--space-3); }
   .questionCard { padding: var(--space-5); }
   .kitFeature .split { grid-template-columns: .65fr 1fr; gap: var(--space-6); }
